@@ -14,10 +14,8 @@ class Food {
   final String description;
   final IconData icon;
 
-  /// URL foto menu. Bila gagal dimuat, ikon yang ditampilkan.
   final String imageUrl;
 
-  /// Contoh: 112000 -> "Rp 112.000"
   String get priceLabel {
     final grouped = price.toString().replaceAllMapped(
       RegExp(r'\B(?=(\d{3})+(?!\d))'),
@@ -27,8 +25,6 @@ class Food {
   }
 }
 
-/// Menu ramen Joffi Ramen. Harga dari daftar menu GrabFood outlet Joffi Ramen
-/// (Tanjung Duren); harga di outlet lain atau di kasir bisa berbeda.
 const List<Food> foodMenu = [
   Food(
     name: 'Mala Ramen',
@@ -72,7 +68,6 @@ const List<Food> foodMenu = [
   ),
 ];
 
-/// Foto menu dari internet, dengan placeholder ikon saat memuat / gagal.
 class FoodImage extends StatelessWidget {
   const FoodImage({super.key, required this.food, this.width, this.height});
 

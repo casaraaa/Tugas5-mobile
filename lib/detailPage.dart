@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:tugas5/food.dart';
 
-const _brand = Color(0xFFC8102E); // merah
+const _brand = Color(0xFFC8102E); 
 
 class DetailPage extends StatelessWidget {
   const DetailPage({super.key, required this.food});

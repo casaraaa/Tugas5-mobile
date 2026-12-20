@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:tugas5/food.dart';
 import 'package:tugas5/detailPage.dart';
 
-const _brand = Color(0xFFC8102E); // merah
-const _ink = Color(0xFF2B1B17); // cokelat tua
+const _brand = Color(0xFFC8102E); 
+const _ink = Color(0xFF2B1B17); 
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
